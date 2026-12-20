@@ -37,7 +37,20 @@ Acredito que qualidade vai além de encontrar bugs: envolve compreender requisit
 
 ## 🚀 Projetos em destaque
 
-### 🧪 01. Automação de Testes Web com Playwright
+### 🛒 01. Nova Aurora Store Test Lab ![Novo](https://img.shields.io/badge/-🆕%20NOVO-4F46E5?style=flat-square) ![Em construção](https://img.shields.io/badge/-🚧%20em%20constru%C3%A7%C3%A3o-orange?style=flat-square)
+
+> 🔥 **Minha publicação mais recente!**
+
+E-commerce fictício criado como **laboratório de estudos para QA**, com três perfis de acesso (Administrador, Operador de Caixa e Cliente), regras de negócio reais, API documentada em Swagger e dados persistentes no Supabase.
+
+**O objetivo** é praticar testes manuais, testes de API, validação de dados no banco e automação com Selenium + Java, Playwright e Cypress, em uma aplicação realista e segura, com dados 100% fictícios.
+
+🛠️ **Tecnologias:** React, TypeScript, Vite, Supabase, PostgreSQL, Vercel e Swagger.
+
+🚀 **Aplicação:** [novaaurorastore.vercel.app](https://novaaurorastore.vercel.app/login)
+🔗 **Repositório:** [Nova Aurora Store Test Lab](https://github.com/JacksonTestLab/SEU-REPOSITORIO)
+
+### 🧪 02. Automação de Testes Web com Playwright
 
 Projeto prático voltado à automação de testes de aplicações web utilizando Playwright, com foco na criação, execução e validação de cenários de testes automatizados.
 
@@ -45,7 +58,7 @@ Projeto prático voltado à automação de testes de aplicações web utilizando
 
 🔗 **Repositório:** [app.northwind](https://github.com/JacksonTestLab/app.northwind)
 
-### 🌐 02. Testes de API com Playwright
+### 🌐 03. Testes de API com Playwright
 
 Projeto prático relacionado à implementação e execução de testes de API utilizando Playwright.
 
@@ -53,7 +66,7 @@ Projeto prático relacionado à implementação e execução de testes de API ut
 
 🔗 **Repositório:** [api.northwind](https://github.com/JacksonTestLab/api.northwind)
 
-### 🗄️ 03. SQL & Banco de Dados para QA
+### 🗄️ 04. SQL & Banco de Dados para QA
 
 Projeto prático desenvolvido durante os estudos de SQL e banco de dados para QA.
 
@@ -69,9 +82,10 @@ Atualmente, estou ampliando meus conhecimentos técnicos por meio de estudos e p
 
 | Curso / Projeto | Status |
 |---|---|
+| 🛒 Nova Aurora Store Test Lab | 🚧 Projeto em construção |
 | 🔌 Testes de API com Postman | 🟡 Em andamento |
 | ☕ Selenium WebDriver + Java | 🟡 Em andamento |
-| 🛒 Nova Aurora Store Test Lab | 🚧 Projeto em construção |
+
 ---
 
 ## 🎯 Competências em desenvolvimento
@@ -88,6 +102,7 @@ Atualmente, estou ampliando meus conhecimentos técnicos por meio de estudos e p
 | Versionamento | Git e GitHub |
 | Relatórios de Testes | Allure Report, geração e análise de relatórios, evidências e resultados de execução |
 | Documentação | Relatórios de execução, evidências e README |
+
 ---
 
 ## 🎯 Objetivo profissional
